@@ -167,5 +167,25 @@
     {
         "imgLink": "../img/photos/mr-doily-bus-stop-standing",
         "alt": "Mr. Doily standing at a bus stop"
+    },
+
+    {
+        "imgLink": "../img/photos/mr-doily-from-in-the-crowd",
+        "alt": "Mr. Doily playing in front of a crowd, from the perspective of someone in the crowd"
+    },
+
+    {
+        "imgLink": "../img/photos/mr-doily-leaning-against-garage",
+        "alt": "Mr. Doily leaning against a graffiti-covered garage door"
+    },
+
+    {
+        "imgLink": "../img/photos/mr-doily-playing-to-a-crowd",
+        "alt": "Mr. Doily playing to a large crowd, backs to the camera"
+    },
+
+    {
+        "imgLink": "../img/photos/overexposed-shot-of-mr-doily-in-an-alleyway",
+        "alt": "Mr. Doily in an alleyway, image very exposed"
     }
 ]
