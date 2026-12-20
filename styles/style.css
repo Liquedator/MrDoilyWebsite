@@ -14,6 +14,14 @@ html, body {
     line-height: 1.45;
 }
 
+a {
+    text-decoration: none;
+}
+
+.underlineText:hover {
+    text-decoration: underline;
+}
+
 b {
     -webkit-text-stroke: 1px currentColor;
 }
@@ -251,7 +259,6 @@ b {
     gap: 4.6vw;
 }
 
-
 .gigItem {
     width: 20vw;
     box-sizing: border-box;
@@ -324,8 +331,146 @@ b {
     }
 }
 
-a {
-    text-decoration: none;
+/*merch.html*/
+.merchTitle {
+    text-align: center;
+    font-size: 1.8vw;
+    margin-top: 2vh;
+}
+
+.merchSubtitle {
+    text-align: center;
+    font-size: 1vw;
+    margin-left: 5vw;
+    margin-right: 5vw;
+}
+
+.merchContainer {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-left: 7vw;
+    padding-right: 3vw;
+    padding-bottom: 2vw;
+    gap: 2vw;
+}
+
+.merchItem {
+    width: 40vw;
+    box-sizing: border-box;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.merchName {
+    text-align: center;
+    font-size: 1.5vw;
+    background-color: black;
+    color: white;
+    padding: 0.4vw 0.75vw;
+    overflow: hidden;
+    position: relative;
+    align-items: center;
+    container-type: inline-size;
+}
+
+.merchPrice {
+    margin-bottom: 0.5vw;
+    text-align: center;
+    font-size: 1.5vw;
+    background-color: black;
+    color: white;
+    padding: 0.4vw 0.75vw;
+    overflow: hidden;
+    position: relative;
+    align-items: center;
+    container-type: inline-size;
+}
+
+
+
+.merchSlideshow {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.merchSlideshow .track {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.4s ease-in-out;
+}
+
+.merchSlideshow .slide {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+}
+
+.merchSlideshow .slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.merchSlideshow button {
+    z-index: 1;
+}
+
+.merchName span {
+    display: inline-block;
+    white-space: nowrap;
+    flex-shrink: 0;
+
+    animation: scrollText 4s linear infinite alternate;
+}
+
+.merchDesc {
+    margin-top: 0.5vw;
+    margin-bottom: 0.5vw;
+    font-size: 1vw;
+    white-space: pre-line;
+    flex-grow: 1;
+}
+
+.buyButton {
+    text-align: center;
+    font-size: 1.5vw;
+    margin-top: 0.5vw;
+    background-color: green;
+    color: white;
+    padding: 0.4vw 0.75vw;
+    overflow: hidden;
+    position: relative;
+    height: 2vw;    
+    align-items: center;
+    container-type: inline-size;
+    border-style: double;
+    border-radius: 25px;
+}
+
+.buyButton:hover {
+    filter: brightness(0.8);
+}
+
+.soldOut {
+    text-align: center;
+    font-size: 1.5vw;
+    margin-top: 0.5vw;
+    background-color: red;
+    color: white;
+    padding: 0.4vw 0.75vw;
+    overflow: hidden;
+    position: relative;
+    height: 2vw;    
+    align-items: center;
+    container-type: inline-size;
+    border-style: double;
+    border-radius: 25px;
 }
 
 /*socials.html*/
@@ -690,13 +835,58 @@ button {
         width: 40vw;
         box-sizing: border-box;
     }
-
+    
     .posterCaption {
         font-size: 3vw;
         height: 4vw;
         margin-top: 1vw;
     }
-    
+
+    .merchTitle {
+        text-align: center;
+        font-size: 4vw;
+        margin-top: 1vh;
+    }
+
+    .merchSubtitle {
+        text-align: center;
+        font-size: 2vw;
+    }
+
+    .merchContainer {
+        grid-template-columns: 1fr;
+        padding-left: 5vw;
+        padding-right: 5vw;
+        padding-bottom: 2vw;
+        gap: 10vw;
+    }
+
+    .merchItem {
+        width: 90vw;
+    }
+
+    .merchDesc {
+        font-size: 2.5vw;
+        margin-top: 2vw;
+        margin-bottom: 2vw;
+    }
+
+    .merchName {
+        font-size: 4vw;
+    }
+
+    .merchPrice {
+        font-size: 4vw;
+        margin-bottom: 1vw;
+    }
+
+    .buyButton,
+    .soldOut {
+        font-size: 4vw;
+        height: auto;
+        margin-top: 1vw;
+    }
+
     .aboutDesc {
         font-size: 3.6vw;
         margin-left: 15vw;

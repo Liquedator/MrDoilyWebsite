@@ -1,0 +1,21 @@
+[
+    {
+        "name": "The Elusive Mr. Doily - Limited Edition Numbered Compact Disc",
+        "desc": "Edition of 100\nComes in a beautiful jewel case CD with a lyric booklet for your reading pleasure.\nEach disc is a doily stamped with a number from 1-100!\nCD Art by Jack Taylor, Leila Edelstein, and Jackson Markowitsch",
+        "sku": "MD-TEMD-LENCD",
+        "price": "$15",
+        "link": "https://mrdoily.bandcamp.com/album/the-elusive-mr-doily",
+        "available": true,
+        "imageCount": 5
+    },
+
+    {
+        "name": "Mr. Doily Bucket Hat",
+        "desc": "A white bucket hat sporting the Mr. Doily namesake, so you can show all your friends how cool you are.",
+        "sku": "MD-MISC-BH",
+        "price": "$10",
+        "link": "https://mrdoily.bandcamp.com/merch/mr-doily-bucket-hat",
+        "available": true,
+        "imageCount": 2
+    }
+]
