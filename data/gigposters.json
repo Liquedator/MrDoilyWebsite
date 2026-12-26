@@ -1,6 +1,19 @@
 [
     {
         "visible": true,
+        "imgLink": "../img/posters/20270109Riviera",
+        "fallbackExt": "jpg",
+        "external": true,
+        "externalLink": "https://events.humanitix.com/riviera-blue-mind-theory-anniversary-show-w-mudbath-and-mr-doily",
+        "alt": "Riviera 09/01/2027 Poster",
+        "id": "09012027",
+        "date": "2027-01-09",
+        "caption": "Our first gig in Frankston supporting our good friends Riviera!",
+        "headliner": false
+    },
+
+    {
+        "visible": true,
         "imgLink": "../img/posters/20261121EPLaunch",
         "fallbackExt": "jpg",
         "external": true,
