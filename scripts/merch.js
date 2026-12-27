@@ -5,8 +5,8 @@ async function populateMerch() {
     const availableContainer = document.getElementById("availableContainer");
     const soldOutContainer = document.getElementById("soldOutContainer");
 
-    itemsAvailable = false;
-    soldOutCaption = false;
+    let itemsAvailable = false;
+    let soldOutCaption = false;
 
     for (const merch of jsonData) {
         const merchItem = document.createElement("div");
@@ -26,7 +26,7 @@ async function populateMerch() {
         price.textContent = merch.price;
         merchItem.appendChild(price);
 
-        const slideshow = createMerchSlideshow(merch.sku, merch.imageCount);
+        const slideshow = createMerchSlideshow(merch.sku, merch.ext);
         merchItem.appendChild(slideshow);
 
         const desc = document.createElement("div");
@@ -98,20 +98,20 @@ function createSlide(photo) {
     return picture;
 }
 
-function createMerchSlideshow(sku, imageCount = 1) {
+function createMerchSlideshow(sku, ext) {
     const container = document.createElement("div");
     container.classList.add("merchSlideshow");
 
     const track = document.createElement("div");
     track.classList.add("track");
 
-    for (let i = 1; i <= imageCount; i++) {
-        const path = "../img/merch/" + sku + "/" + i;
+    for (let i = 0; i < ext.length; i++) {
+        const path = "../img/merch/" + sku + "/" + (i + 1);
 
         const slide = createSlide({
             webp: path + ".webp",
-            fallback: path + ".png",
-            alt: sku + " image " + i
+            fallback: path + ext[i],
+            alt: sku + " image " + (i + 1)
         });
 
         track.appendChild(slide);

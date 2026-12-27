@@ -6,7 +6,7 @@
         "price": "$15",
         "link": "https://mrdoily.bandcamp.com/album/the-elusive-mr-doily",
         "available": true,
-        "imageCount": 5
+        "ext": [".png",".png",".png",".png",".png"]
     },
 
     {
@@ -16,6 +16,6 @@
         "price": "$10",
         "link": "https://mrdoily.bandcamp.com/merch/mr-doily-bucket-hat",
         "available": false,
-        "imageCount": 2
+        "ext": [".jpg",".jpg",".jpg",".png",".png"]
     }
 ]
