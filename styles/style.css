@@ -22,6 +22,10 @@ a {
     text-decoration: underline;
 }
 
+a:visited {
+    color: blueviolet;
+}
+
 b {
     -webkit-text-stroke: 1px currentColor;
 }
